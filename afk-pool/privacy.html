@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081412"><meta name="referrer" content="no-referrer">
+<title>AFK Pool · Privacy</title><meta name="description" content="AFK Pool runs on your iPhone. You can play against the computer or share the phone without signing in. Apple Game Center handles online games. We run no separate game server and use no ads, trackers or third-party analytics in the app.">
+<style>
+:root{color-scheme:dark;--base:#081412;--paper:#fff8e4;--muted:#c0d0c8;--gold:#ffcc66;--jade:#88e7bd;--line:#305046;font:100%/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);background:var(--base);overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+body:before{content:"";position:absolute;inset:0 0 auto;height:28rem;z-index:-1;background:radial-gradient(ellipse at 82% 0,#11504066,transparent 71%)}
+a{color:var(--gold);text-decoration-thickness:.07em;text-underline-offset:.2em}
+a:hover,summary:hover{color:white}
+:focus-visible{outline:3px solid var(--jade);outline-offset:4px;border-radius:.2em}
+.wrap{margin:auto;max-width:69rem;padding:0 clamp(1.25rem,5vw,4rem)}
+header,footer,.languages,nav,.logo{display:flex;align-items:center;gap:1.35rem;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{padding:1.25rem 0;border-bottom:1px solid var(--line);gap:.85rem 2rem}
+header a,.languages a{display:inline-flex;align-items:center;min-height:44px;font-size:.98rem;font-weight:600;text-decoration:none}
+.logo{white-space:nowrap;gap:.22em;font:italic 900 1.65rem/1 "Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:-.06em}
+.logo span:first-child{color:var(--gold)}
+nav a{color:var(--muted)}
+nav a[aria-current]{color:var(--paper);box-shadow:inset 0 -2px var(--gold)}
+.languages{gap:.15rem 1.2rem;padding-top:.45rem}
+.languages a{font-size:.875rem;color:var(--muted);font-weight:500}
+.languages a[aria-current],.languages a:hover{color:var(--gold);text-decoration:underline}
+.heading{display:grid;grid-template-columns:1fr clamp(4.5rem,15vw,9.5rem);gap:1.25rem;align-items:center;margin:clamp(1.5rem,5vw,3rem) 0}
+.mark{display:block;width:100%;height:auto;transform:rotate(-18deg);filter:drop-shadow(.3rem .6rem .5rem #0005)}
+small,.tag{font-size:.8rem;color:var(--muted)}
+.tag{color:var(--jade);font-weight:650;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font:italic 900 clamp(2.45rem,6.1vw,4.7rem)/1.01 "Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:-.045em;text-wrap:balance;margin:.6rem 0 1rem}
+h2{font-size:1.3rem;letter-spacing:-.02em;line-height:1.25}
+p{color:var(--muted);max-width:68ch}
+.heading p{font-size:clamp(1rem,1.8vw,1.14rem)}
+strong{color:var(--paper);font-weight:600}
+.content{display:grid;grid-template-columns:minmax(0,1.83fr) minmax(16rem,1fr);align-items:start;gap:clamp(1.5rem,4vw,3rem)}
+.content section,details{border-bottom:1px solid var(--line);padding:1.2rem 0}
+.content section:first-child,details:first-child{border-top:1px solid var(--line)}
+.content p{margin-top:.7rem}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-weight:650;font-size:1.08rem;line-height:1.4;cursor:pointer;list-style:none;padding:.2rem 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;color:var(--gold);font:500 1.5rem/1 system-ui}
+details[open] summary:after{content:"−"}
+details[open] p{padding:0 1rem .25rem 0}
+.source{display:inline-block;margin-top:.85rem;padding:.32rem 0;font-weight:550}
+aside{padding:1.4rem;background:#112a23;border-radius:1rem;border:1px solid var(--line)}
+aside h2{color:var(--gold)}
+aside p{font-size:.98rem}
+.email{display:block;width:100%;padding:.88rem .6rem;background:var(--gold);color:var(--base);font-size:.956rem;font-weight:680;line-height:1.35;text-align:center;border-radius:.66rem;text-decoration:none;margin-top:1.2rem}
+.email:hover{background:#ffdf97;color:var(--base)}
+footer{margin-top:3rem;padding:1.55rem 0 2.4rem;border-top:1px solid var(--line);gap:1rem}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+.page{display:none}
+.page:target,.page[data-active]{display:block}
+body:not(:has(.page:target)) .page:first-of-type:not([data-off]){display:block}
+@media(max-width:46rem){
+ .content{display:flex;flex-direction:column;gap:2rem}.content>*{width:100%}
+ .heading{gap:.75rem;align-items:start;grid-template-columns:minmax(0,1fr) clamp(3.2rem,14vw,5.5rem)}
+ .heading .tag,.heading h1{grid-column:1}
+ .heading p{grid-column:1/-1}
+ .heading .mark{grid-row:1/3;grid-column:2;align-self:center}
+ h1{margin:.1rem 0 .4rem}
+ .tag{font-size:.7rem;letter-spacing:.08em}
+ .languages{gap:0 1rem}.languages a{font-size:.82rem}
+ header{gap:.3rem 1rem}nav{gap:1rem}.logo{font-size:1.45rem}
+ header a{font-size:.94rem}footer{margin-top:1.8rem}.content section,details{padding:.96rem 0}
+}
+@media(min-width:46.001rem){
+ .heading .mark{grid-column:2;grid-row:1/4}.heading{row-gap:0}
+}
+@media(max-width:23rem){.heading .mark{display:none}.heading{grid-template-columns:1fr}}
+@media print{body{background:white;color:black}.wrap{max-width:100%}.language,nav,.languages,.mark,footer{display:none}
+ aside,aside h2,p,strong,h1,h2,a,.tag,.email{color:black;background:transparent}.content{display:block}aside{margin-top:1.5rem}}
+</style></head><body><main>
+<article class="page" id="en" lang="en" data-title="AFK Pool · Privacy"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=en#en">Support</a><a href="privacy.html?lang=en#en" aria-current="page">Privacy</a></nav></header>
+<nav class="languages" aria-label="Language">
+<a lang="en" hreflang="en" href="privacy.html?lang=en#en" aria-current="page">English</a>
+<a lang="nl" hreflang="nl" href="privacy.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="privacy.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="privacy.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="privacy.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Version 1.0</span><h1>Privacy in AFK Pool</h1><p>AFK Pool runs on your iPhone. You can play against the computer or share the phone without signing in. Apple Game Center handles online games. We run no separate game server and use no ads, trackers or third-party analytics in the app.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-en" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-en" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-en)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-en)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<section><h2>On your iPhone</h2>
+<p>AFK Pool saves local games, replays, settings and results so you can resume play and see statistics. For online games it uses player and match IDs to keep track of results, pending rules and the last turn you saw. An unsent shot can include the table, replay and opponent’s display name. It stays on the device until sent, superseded or cleared.</p>
+</section>
+<section><h2>Playing through Game Center</h2>
+<p>When you open AFK Pool, the app checks your Game Center sign-in and loads your matches if connected. Apple manages friends, matchmaking, invitations, turns and notifications. You and your opponent share display names, rules, ball positions, shots, replays and results through Game Center. AFK Pool does not read your contacts or copy your friends list.</p>
+<p>Apple processes game activity, friends and the people you play with to provide and improve Game Center. Apple says it keeps the information it collects about you in Game Center while you maintain the associated Apple Account.</p>
+<a class="source" href="https://www.apple.com/legal/privacy/data/en/game-center/" rel="noreferrer">Game Center &amp; Privacy</a>
+</section>
+<section><h2>Your choices and deletion</h2>
+<p>On the home screen tap <strong>…</strong> beside a local game, then <strong>Delete</strong>. For online games, you can decline an invitation, resign or remove a finished match from your list. Removing a game leaves your opponent’s copy and may leave local statistics and match identifiers.</p>
+<p>Local records have no automatic expiry. Deleting the app clears its data on this iPhone, including unsent moves. Device backups and Game Center records are managed separately. In iPhone Settings, open <strong>Game Center</strong> to adjust sharing or sign out. You can manage notifications separately. For Apple-held data, contact Apple.</p>
+<a class="source" href="https://privacy.apple.com/" rel="noreferrer">Apple’s privacy portal</a>
+</section>
+<section><h2>Support and this website</h2>
+<p>If you email us, we use your address, message and any attachments to handle your request. Gmail processes that correspondence. We keep it only as long as needed for support and any required recordkeeping.</p>
+<p>These pages use no tracking cookies or analytics. GitHub Pages serves the site and logs visitors’ IP addresses for security. GitHub manages those logs under its own privacy statement.</p>
+<a class="source" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noreferrer">GitHub Pages and IP addresses</a>
+</section>
+</div><aside><h2>Privacy requests</h2><p>Email the developer about your information or to request access, correction or deletion of support correspondence. Please leave out passwords and Apple Account details.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20privacy">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="support.html?lang=en#en">Support</a></footer></div></article>
+<article class="page" id="nl" lang="nl" data-title="AFK Pool · Privacy"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=nl#nl">Hulp</a><a href="privacy.html?lang=nl#nl" aria-current="page">Privacy</a></nav></header>
+<nav class="languages" aria-label="Taal">
+<a lang="en" hreflang="en" href="privacy.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="privacy.html?lang=nl#nl" aria-current="page">Nederlands</a>
+<a lang="de" hreflang="de" href="privacy.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="privacy.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="privacy.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Versie 1.0</span><h1>Privacy in AFK Pool</h1><p>AFK Pool draait op je iPhone. Je kunt zonder inloggen tegen de computer spelen of de telefoon delen. Voor online partijen gebruiken we Apple Game Center. We hebben geen eigen spelserver en gebruiken in de app geen advertenties, trackers of analysediensten van derden.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-nl" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-nl" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-nl)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-nl)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<section><h2>Op je iPhone</h2>
+<p>AFK Pool bewaart lokale partijen, herhalingen, instellingen en resultaten zodat je verder kunt spelen en statistieken kunt bekijken. Bij online partijen gebruikt de app speler- en partijcodes om resultaten, nog te versturen spelregels en de laatst bekeken beurt bij te houden. Een onverstuurde stoot kan de tafelstand, de herhaling en de schermnaam van je tegenstander bevatten. Die gegevens blijven op je toestel tot de stoot is verstuurd, vervangen of gewist.</p>
+</section>
+<section><h2>Spelen via Game Center</h2>
+<p>Als je AFK Pool opent, controleert de app of je bij Game Center bent ingelogd. Bij verbinding haalt de app je partijen op. Apple regelt de vriendenlijst, het zoeken van spelers, uitnodigingen, beurten en meldingen. Via Game Center deel je met je tegenstander jullie schermnamen, spelregels, balposities, stoten, herhalingen en resultaten. AFK Pool leest je contacten niet en kopieert je vriendenlijst niet.</p>
+<p>Apple verwerkt je spelactiviteit en gegevens over je vrienden en medespelers om Game Center aan te bieden en te verbeteren. Volgens Apple bewaart Game Center de verzamelde gegevens over jou zolang je het gekoppelde Apple Account aanhoudt.</p>
+<a class="source" href="https://www.apple.com/legal/privacy/data/nl/game-center/" rel="noreferrer">Game Center en privacy</a>
+</section>
+<section><h2>Je keuzes en gegevens verwijderen</h2>
+<p>Tik op het beginscherm naast een lokale partij op <strong>…</strong> en dan op <strong>Verwijder</strong>. Online kun je een uitnodiging afwijzen, opgeven of een afgelopen partij uit je lijst verwijderen. De kopie van je tegenstander blijft bestaan. Ook lokale statistieken en partijcodes kunnen bewaard blijven.</p>
+<p>Lokale gegevens verlopen niet automatisch. Verwijder je de app, dan wis je de appgegevens op deze iPhone, inclusief onverstuurde stoten. Reservekopieën en Game Center-gegevens worden apart beheerd. Open <strong>Game Center</strong> in de instellingen van je iPhone om te kiezen wat je deelt of om uit te loggen. Meldingen stel je apart in. Voor gegevens die Apple bewaart, kun je bij Apple terecht.</p>
+<a class="source" href="https://privacy.apple.com/" rel="noreferrer">Privacyportaal van Apple</a>
+</section>
+<section><h2>Hulp en deze website</h2>
+<p>Mail je ons, dan gebruiken we je e-mailadres, bericht en eventuele bijlagen om je vraag te beantwoorden. Gmail verwerkt die correspondentie. We bewaren die zolang dat nodig is om je te helpen en aan eventuele wettelijke bewaarplichten te voldoen.</p>
+<p>Deze pagina’s gebruiken geen trackingcookies of analysediensten. GitHub Pages host de website en registreert IP-adressen van bezoekers voor de beveiliging. GitHub beheert die gegevens volgens zijn eigen privacyverklaring.</p>
+<a class="source" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noreferrer">GitHub Pages en IP-adressen</a>
+</section>
+</div><aside><h2>Privacyvragen</h2><p>Mail de ontwikkelaar voor vragen over je gegevens of om inzage, correctie of verwijdering van je berichten aan onze helpdesk te vragen. Laat wachtwoorden en gegevens van je Apple Account weg.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20privacy">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="support.html?lang=nl#nl">Hulp</a></footer></div></article>
+<article class="page" id="de" lang="de" data-title="AFK Pool · Datenschutz"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=de#de">Hilfe</a><a href="privacy.html?lang=de#de" aria-current="page">Datenschutz</a></nav></header>
+<nav class="languages" aria-label="Sprache">
+<a lang="en" hreflang="en" href="privacy.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="privacy.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="privacy.html?lang=de#de" aria-current="page">Deutsch</a>
+<a lang="fr" hreflang="fr" href="privacy.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="privacy.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Version 1.0</span><h1>Datenschutz bei AFK Pool</h1><p>AFK Pool läuft auf deinem iPhone. Du kannst ohne Anmeldung gegen den Computer spielen oder das iPhone mit jemandem teilen. Onlinepartien laufen über Apple Game Center. Wir betreiben keinen eigenen Spielserver und nutzen in der App weder Werbung noch Tracking oder Analysedienste Dritter.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-de" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-de" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-de)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-de)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<section><h2>Auf deinem iPhone</h2>
+<p>AFK Pool speichert lokale Partien, Wiederholungen, Einstellungen und Ergebnisse, damit du weiterspielen und Statistiken sehen kannst. Bei Onlinepartien ordnet die App Ergebnisse, ausstehende Regeln und den zuletzt gesehenen Zug über Spieler- und Partiekennungen zu. Ein ungesendeter Stoß kann die Tischpositionen, die Wiederholung und den Anzeigenamen des Gegenübers enthalten. Er bleibt auf dem Gerät, bis er gesendet, ersetzt oder gelöscht wird.</p>
+</section>
+<section><h2>Spielen über Game Center</h2>
+<p>Beim Start prüft AFK Pool deine Anmeldung beim Game Center und lädt bei bestehender Verbindung deine Partien. Apple verwaltet Freundschaften, Spielersuche, Einladungen, Züge und Mitteilungen. Beide Seiten sehen über Game Center Anzeigenamen, Regeln, Kugelpositionen, Stöße, Wiederholungen und Ergebnisse. AFK Pool liest deine Kontakte nicht aus und kopiert deine Freundesliste nicht.</p>
+<p>Apple verarbeitet Spielaktivität und Daten zu Freundschaften und Mitspielern, um Game Center bereitzustellen und zu verbessern. Laut Apple bleiben die dort über dich erfassten Daten gespeichert, solange du den verknüpften Apple Account behältst.</p>
+<a class="source" href="https://www.apple.com/legal/privacy/data/de/game-center/" rel="noreferrer">Game Center &amp; Datenschutz</a>
+</section>
+<section><h2>Deine Auswahl und das Löschen von Daten</h2>
+<p>Tippe auf der Startseite neben einer lokalen Partie auf <strong>…</strong> und dann auf <strong>Löschen</strong>. Online kannst du eine Einladung ablehnen, aufgeben oder eine beendete Partie aus deiner Liste entfernen. Die Kopie der anderen Person bleibt erhalten. Lokale Statistiken und Partiekennungen können bestehen bleiben.</p>
+<p>Lokale Daten haben kein automatisches Ablaufdatum. Beim Löschen der App werden ihre Daten auf diesem iPhone samt ungesendeten Stößen entfernt. Backups und Game Center-Daten werden separat verwaltet. In den iPhone-Einstellungen kannst du unter <strong>Game Center</strong> Freigaben ändern oder dich abmelden. Mitteilungen kannst du separat einstellen. Wende dich für Daten bei Apple direkt an Apple.</p>
+<a class="source" href="https://privacy.apple.com/" rel="noreferrer">Datenschutzportal von Apple</a>
+</section>
+<section><h2>Support und diese Website</h2>
+<p>Wenn du uns schreibst, verwenden wir deine E-Mail-Adresse, Nachricht und etwaige Anhänge zur Bearbeitung deiner Anfrage. Gmail verarbeitet den Schriftverkehr. Wir bewahren ihn nur so lange auf, wie es für den Support und etwaige gesetzliche Aufbewahrungspflichten nötig ist.</p>
+<p>Diese Seiten nutzen keine Tracking-Cookies oder Analysedienste. GitHub Pages stellt die Website bereit und protokolliert IP-Adressen zu Sicherheitszwecken. GitHub verwaltet diese Protokolle nach seiner eigenen Datenschutzerklärung.</p>
+<a class="source" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noreferrer">GitHub Pages und IP-Adressen</a>
+</section>
+</div><aside><h2>Datenschutzanfragen</h2><p>Schreibe dem Entwickler bei Fragen zu deinen Daten oder wenn du Auskunft, Berichtigung oder Löschung deiner Supportnachrichten wünschst. Sende keine Passwörter oder Daten deines Apple Accounts.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20privacy">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="support.html?lang=de#de">Hilfe</a></footer></div></article>
+<article class="page" id="fr" lang="fr" data-title="AFK Pool · Confidentialité"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=fr#fr">Assistance</a><a href="privacy.html?lang=fr#fr" aria-current="page">Confidentialité</a></nav></header>
+<nav class="languages" aria-label="Langue">
+<a lang="en" hreflang="en" href="privacy.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="privacy.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="privacy.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="privacy.html?lang=fr#fr" aria-current="page">Français</a>
+<a lang="es" hreflang="es" href="privacy.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Version 1.0</span><h1>Confidentialité dans AFK Pool</h1><p>AFK Pool fonctionne sur votre iPhone. Vous pouvez jouer contre l’ordinateur ou à deux sur le même appareil sans vous connecter. Apple Game Center gère les parties en ligne. Nous n’exploitons pas de serveur de jeu et l’app ne contient ni publicité, ni traceur, ni outil d’analyse tiers.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-fr" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-fr" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-fr)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-fr)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<section><h2>Sur votre iPhone</h2>
+<p>AFK Pool conserve les parties locales, les rediffusions, les réglages et les résultats pour vous permettre de reprendre une partie et de consulter vos statistiques. Pour les parties en ligne, les identifiants de joueur et de partie permettent de suivre les résultats, les règles en attente et le dernier tour consulté. Un coup en attente peut inclure la position des billes, la rediffusion et le pseudo adverse. Il reste sur l’appareil jusqu’à son envoi, son remplacement ou sa suppression.</p>
+</section>
+<section><h2>Jouer avec Game Center</h2>
+<p>À l’ouverture, AFK Pool vérifie votre connexion à Game Center et charge vos parties si vous êtes connecté. Apple gère les amis, la recherche d’adversaires, les invitations, les tours et les notifications. Vous partagez avec votre adversaire vos pseudos, les règles, les positions des billes, les coups, les rediffusions et les résultats via Game Center. AFK Pool ne consulte pas vos contacts et ne copie pas votre liste d’amis.</p>
+<p>Apple traite votre activité de jeu et des informations sur vos amis et partenaires de jeu pour assurer et améliorer le service. Selon Apple, Game Center conserve les données recueillies à votre sujet tant que vous gardez le compte Apple associé.</p>
+<a class="source" href="https://www.apple.com/legal/privacy/data/fr/game-center/" rel="noreferrer">Game Center et confidentialité</a>
+</section>
+<section><h2>Vos choix et la suppression des données</h2>
+<p>Sur l’écran d’accueil, touchez <strong>…</strong> à côté d’une partie locale puis <strong>Supprimer</strong>. En ligne, vous pouvez refuser une invitation, abandonner ou retirer une partie terminée de votre liste. La copie de votre adversaire reste disponible. Certaines statistiques et certains identifiants de partie peuvent rester sur votre iPhone.</p>
+<p>Les données locales n’expirent pas automatiquement. Supprimer l’app efface ses données sur cet iPhone, y compris les coups en attente. Les sauvegardes et données de Game Center sont gérées séparément. Dans les réglages de l’iPhone, ouvrez <strong>Game Center</strong> pour modifier vos choix de partage ou vous déconnecter. Vous pouvez régler les notifications séparément. Pour les données détenues par Apple, adressez-vous à Apple.</p>
+<a class="source" href="https://privacy.apple.com/" rel="noreferrer">Portail de confidentialité d’Apple</a>
+</section>
+<section><h2>Assistance et site web</h2>
+<p>Lorsque vous nous écrivez, nous utilisons votre adresse e-mail, votre message et les pièces jointes pour traiter votre demande. Gmail traite ces échanges. Nous les conservons uniquement le temps nécessaire au suivi et au respect des éventuelles obligations légales de conservation.</p>
+<p>Ces pages n’utilisent ni cookies de suivi ni services d’analyse. GitHub Pages héberge ce site et enregistre les adresses IP des visiteurs pour des raisons de sécurité. GitHub gère ces journaux selon sa propre déclaration de confidentialité.</p>
+<a class="source" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noreferrer">GitHub Pages et les adresses IP</a>
+</section>
+</div><aside><h2>Vos droits</h2><p>Écrivez au développeur pour toute question sur vos données ou pour demander l’accès à vos échanges avec l’assistance, leur rectification ou leur suppression. N’envoyez ni mot de passe ni données de votre compte Apple.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20privacy">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="support.html?lang=fr#fr">Assistance</a></footer></div></article>
+<article class="page" id="es" lang="es" data-title="AFK Pool · Privacidad"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=es#es">Ayuda</a><a href="privacy.html?lang=es#es" aria-current="page">Privacidad</a></nav></header>
+<nav class="languages" aria-label="Idioma">
+<a lang="en" hreflang="en" href="privacy.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="privacy.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="privacy.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="privacy.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="privacy.html?lang=es#es" aria-current="page">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Versión 1.0</span><h1>Privacidad en AFK Pool</h1><p>AFK Pool funciona en tu iPhone. Puedes jugar contra el ordenador o compartir el teléfono sin iniciar sesión. Apple Game Center gestiona las partidas en línea. No tenemos un servidor de juego propio ni usamos publicidad, rastreadores o herramientas de análisis de terceros en la app.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-es" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-es" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-es)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-es)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<section><h2>En tu iPhone</h2>
+<p>AFK Pool guarda las partidas locales, las repeticiones, los ajustes y los resultados para que puedas reanudar el juego y consultar tus estadísticas. En línea, los identificadores de jugador y de partida permiten registrar los resultados, las reglas pendientes y el último turno que viste. Un tiro pendiente puede incluir la posición de las bolas, la repetición y el alias de tu rival. Permanece en el dispositivo hasta que se envía, se sustituye o se elimina.</p>
+</section>
+<section><h2>Jugar con Game Center</h2>
+<p>Al abrir AFK Pool, la app comprueba si has iniciado sesión en Game Center y carga tus partidas si tienes conexión. Apple gestiona las amistades, la búsqueda de rivales, las invitaciones, los turnos y las notificaciones. A través de Game Center compartes con tu rival vuestros alias, las reglas, las posiciones de las bolas, los tiros, las repeticiones y los resultados. AFK Pool no lee tus contactos ni copia tu lista de amigos.</p>
+<p>Apple trata tu actividad de juego e información sobre tus amigos y las personas con las que juegas para ofrecer y mejorar Game Center. Según Apple, Game Center conserva los datos que recopila sobre ti mientras mantengas la cuenta de Apple asociada.</p>
+<a class="source" href="https://www.apple.com/legal/privacy/data/es/game-center/" rel="noreferrer">Game Center y la privacidad</a>
+</section>
+<section><h2>Tus opciones y la eliminación de datos</h2>
+<p>En la pantalla de inicio, toca <strong>…</strong> junto a una partida local y elige <strong>Eliminar</strong>. En línea puedes rechazar una invitación, abandonar una partida o quitar una partida terminada de tu lista. La copia de tu rival se conserva. Algunas estadísticas e identificadores pueden permanecer en el iPhone.</p>
+<p>Los datos locales no caducan automáticamente. Al eliminar la app borras sus datos en este iPhone, incluidos los tiros pendientes. Las copias de seguridad y los datos de Game Center se gestionan por separado. Abre <strong>Game Center</strong> en los ajustes del iPhone para cambiar lo que compartes o cerrar sesión. Puedes configurar las notificaciones por separado. Para los datos que conserva Apple, dirígete a Apple.</p>
+<a class="source" href="https://privacy.apple.com/" rel="noreferrer">Portal de privacidad de Apple</a>
+</section>
+<section><h2>Asistencia y sitio web</h2>
+<p>Si nos escribes, usamos tu correo electrónico, tu mensaje y los archivos adjuntos para atender tu solicitud. Gmail procesa esta correspondencia. Solo la conservamos el tiempo necesario para prestarte asistencia y cumplir posibles obligaciones legales de conservación.</p>
+<p>Estas páginas no usan cookies de seguimiento ni herramientas de análisis. GitHub Pages aloja el sitio y registra las direcciones IP de los visitantes por seguridad. GitHub gestiona estos registros conforme a su propia declaración de privacidad.</p>
+<a class="source" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noreferrer">GitHub Pages y las direcciones IP</a>
+</section>
+</div><aside><h2>Solicitudes de privacidad</h2><p>Escribe al desarrollador si tienes preguntas sobre tus datos o si quieres solicitar el acceso, la rectificación o la eliminación de tus mensajes al equipo de soporte. Omite las contraseñas y los datos de tu cuenta de Apple.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20privacy">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="support.html?lang=es#es">Ayuda</a></footer></div></article>
+</main><script>
+function displayLocale(){
+ const locale = location.hash.slice(1) || new URLSearchParams(location.search).get("lang") || "en";
+ const chosen = Array.from(document.querySelectorAll(".page")).find(e => e.id===locale) || document.querySelector(".page");
+ for(const el of document.querySelectorAll(".page")){
+   el.toggleAttribute("data-active", el===chosen);
+   el.toggleAttribute("data-off", el!==chosen);
+ }
+ document.documentElement.lang=chosen.lang;
+ document.title=chosen.dataset.title;
+}
+displayLocale();
+window.addEventListener("hashchange",displayLocale);
+</script></body></html>
