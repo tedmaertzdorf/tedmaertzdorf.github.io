@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101927">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Tileturn · Help &amp; privacy</title>
+<style>
+:root{--sky:#101927;--ink:#152338;--panel:#1b2b40;--mint:#73e7c3;--cream:#fff9e9;--gold:#ffd188;--grey:#b9c9dc;--line:#35465d;color-scheme:dark;font:100%/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--cream);background:radial-gradient(ellipse 42rem 26rem at 68% 0%,#19364975,transparent),var(--sky);overflow-wrap:anywhere}
+header,main,footer{width:min(100% - 2.5rem,48rem);margin-inline:auto}
+header,footer,.brand,.hero,nav,.lang,.swatches,.swatches span{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:1rem;padding:1.75rem 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+h1,h2,h3,.brand,summary,.tile,.logo{font-family:ui-rounded,"SF Pro Rounded","Avenir Next",system-ui,sans-serif;font-weight:800;line-height:1.18}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,7vw,3.8rem);letter-spacing:-.05em;max-width:14ch}h2{font-size:clamp(1.45rem,5vw,1.95rem);letter-spacing:-.03em}
+h3{font-size:1.06rem;margin-top:1.3rem}p,li{color:#d7e3ef}p{margin-top:.7rem}li+li{margin-top:.75rem}
+a{color:var(--mint);text-underline-offset:.2em;text-decoration-thickness:.08em}
+a:hover{color:white}a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:.25rem}
+.skip{position:absolute;top:-10rem;left:1rem}.skip:focus{top:1rem;padding:.75rem;background:var(--ink);z-index:5}
+.brand{font-size:clamp(1.32rem,4vw,1.7rem);gap:.8rem;letter-spacing:-.05em}
+.logo{position:relative;width:2.2rem;height:2.2rem;display:block;margin-left:.25rem}
+.logo b,.tile{display:grid;place-items:center;aspect-ratio:1;border-radius:20%;color:var(--ink);background:var(--cream);box-shadow:0 .105em 0 #b8a382,0 .22em .28em #09132388,inset 0 1px 0 #ffffff9e}
+.logo b{position:absolute;width:1.95rem;font-size:1.4rem;transform:rotate(-15deg);background:var(--gold);top:.14rem;left:-.2rem}
+.logo b+b{transform:rotate(9deg);background:var(--mint);left:.21rem;top:-.14rem;box-shadow:0 .115em #2b997e,inset 0 1px 0 #ffffff77}
+.lang{gap:.65rem;color:var(--grey);font-size:.875rem}
+select{max-width:100%;font:inherit;font-weight:650;color:var(--cream);min-height:44px;background:var(--panel);border-radius:.7rem;border:1px solid #536e88;padding:.55rem .7rem;cursor:pointer}
+.hero{justify-content:space-between;gap:1rem;padding:2.4rem 0 2.1rem}
+nav{flex-wrap:wrap;column-gap:1.2rem;row-gap:0;margin-top:1rem}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:.95rem}
+.grid{flex:none;display:grid;gap:.22em;transform:rotate(7deg);margin:.4rem .8rem 0 0;font-size:clamp(1.05rem,3vw,1.6rem)}
+.tile{width:1.75em;height:1.75em;position:relative}
+.tile.stack{background:var(--mint);box-shadow:0 .095em #348e77,0 .23em #d1ad79,0 .33em .35em #09132388;z-index:1;transform:translateY(-.1em)}
+.tile small{position:absolute;bottom:.22em;right:.4em;font-size:.42em}
+section{padding:1.85rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
+section:target h2{color:var(--mint)}
+.guide{background:var(--panel);border:1px solid var(--line);border-radius:1.35rem;padding:clamp(1rem,4vw,1.8rem);margin-bottom:2.25rem}
+.guide details{margin-top:.95rem;border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:.95rem 0 .1rem;min-height:2.85rem;display:flex;gap:.8rem;align-items:center;justify-content:space-between;color:var(--cream);font-size:1.07rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:600 1.4rem/1 ui-rounded,system-ui;color:var(--mint)}
+details[open] summary:after{content:"−"}
+details[open] summary{color:var(--mint)}details[open]{padding-bottom:.3rem}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.6rem 1rem;margin:1.2rem 0}
+.swatches span{line-height:1.25;gap:.55rem;font-size:.95rem}
+.swatches b{background:#101927;flex:none;color:#91cbff;border-radius:.5rem;padding:.4rem;min-width:2.4rem;text-align:center}
+.swatches span:nth-child(2) b{color:#bdadff}.swatches span:nth-child(3) b{color:var(--gold)}.swatches span:nth-child(4) b{color:#ff9b94}
+.example{border-left:3px solid var(--gold);padding-left:1rem;margin-top:1rem}.example h3{color:var(--gold);margin:0}
+.source{list-style:none;padding:0;line-height:1.5}.source small,footer{color:var(--grey)}
+.source small{display:block;font-size:.9rem}
+footer{border-top:1px solid var(--line);border-bottom:0;font-size:.9rem;margin-top:1rem}
+[hidden]{display:none!important}
+#mail{display:inline-block;font-size:1.08rem;font-weight:700;padding:.65rem 0}
+@media(max-width:35rem){.lang span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}header{gap:.65rem;padding:1.15rem 0}.hero{padding:1.9rem 0 1.6rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.9rem}.hero>div:first-child{display:contents}nav{grid-column:1/-1;grid-row:2;margin:0;column-gap:1rem}.grid{font-size:clamp(.65rem,3.45vw,1.15rem);margin-right:.5rem}h1{font-size:clamp(1.7rem,8vw,2.4rem)}}
+@media(max-width:20rem){.grid{display:none}.hero{display:block}nav{margin-top:.5rem}}
+@media print{body,.guide{background:white}body,h1,h2,h3,summary,p,li,.brand,a,footer{color:black!important}.lang,nav,.grid,.logo,footer a,summary:after{display:none}header,main,footer{width:100%}details *{display:block}h2,h3,summary{break-after:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#guide" data-k="skip">Skip to content</a>
+<header>
+<div class="brand"><span class="logo" aria-hidden="true"><b>T</b><b>T</b></span>Tileturn</div>
+<label class="lang" hidden><span data-k="language">Language</span><select id="lang">
+<option lang="en" value="en">English</option><option lang="nl" value="nl">Nederlands</option><option lang="de" value="de">Deutsch</option><option lang="fr" value="fr">Français</option><option lang="es" value="es">Español</option><option lang="it" value="it">Italiano</option><option lang="pt" value="pt">Português</option><option lang="sv" value="sv">Svenska</option>
+</select></label>
+</header>
+<main>
+<div class="hero">
+<div><h1 data-k="title">Help &amp; privacy</h1>
+<nav><a href="#guide" data-k="How to play">How to play</a><a href="#privacy" data-k="Privacy">Privacy</a><a href="#contact" data-k="contact">Contact</a></nav></div>
+<div class="grid" aria-hidden="true" id="grid"><span class="tile stack" style="grid-area:1 / 1">B<small>2</small></span><span class="tile" style="grid-area:1 / 2">A</span><span class="tile" style="grid-area:1 / 3">T</span><span class="tile" style="grid-area:2 / 1">A</span><span class="tile" style="grid-area:3 / 1">R</span></div>
+</div>
+<section class="guide" id="guide" tabindex="-1">
+<h2 data-k="first">Your first move</h2>
+<p data-k="intro">Choose New game, then Bot to practise or Pass &amp; play to share one phone. Pick a dictionary before you start.</p>
+<p data-k="r0">A word starts in the center. You share a rack of seven tiles. Played tiles are replaced after each turn.</p>
+<p data-k="r1">Tap a tile, then a square, or hold and drag. Connect to the board in one row or column, without gaps. Every word you form must be valid.</p>
+<p data-k="submit">Check the points next to Play. Use Undo to take back a tile before you confirm the move.</p>
+<details open>
+<summary data-k="points">How scoring works</summary>
+<p data-k="r2">Once per turn, cover a letter with a different one. Stack up to three tiles. Only the top letters spell words.</p><p data-k="r3">Add the stack heights for each new or changed word. 2L and 3L double or triple a letter, 2W and 3W a word. Each bonus square works once.</p>
+<div class="swatches">
+<span><b>2L</b><span data-k="Double letter">Double letter</span></span>
+<span><b>3L</b><span data-k="Triple letter">Triple letter</span></span>
+<span><b>2W</b><span data-k="Double word">Double word</span></span>
+<span><b>3W</b><span data-k="Triple word">Triple word</span></span>
+</div>
+<div class="example"><h3 data-k="example">One tile, two words</h3><p data-k="r4">CAT and CAR share a C. Cover it with B to make BAT and BAR. That’s 4 + 4 + 3 = 11 points. Earn 3 for each extra word and 10 for playing all seven tiles.</p></div>
+</details>
+<details><summary data-k="Turns per player">Turns per player</summary><p data-k="r5">Each player gets 12 turns in Classic or 6 in Sprint. Swapping tiles uses a turn. Two passes in a row end the game. Highest score wins.</p></details>
+<details><summary data-k="tips">Playing online</summary><p data-k="tip">On iPhone, sign in under Settings → Game Center. Choose New game → Online for matchmaking, or Invite to play a friend. If a move is missing, open the game and tap … → Refresh.</p><p data-k="r6">Online, you have 72 hours per turn. The daily challenge is one offline move. Make it count!</p></details>
+<details><summary data-k="words">Why was my word rejected?</summary><p data-k="r7">Words need at least two letters. Skip accents and umlauts, and write ß as SS. Spanish keeps Ñ and Swedish keeps Å, Ä and Ö.</p><p data-k="wordtip">Check every crossing word. A spelling must be in the game’s offline list. You can export the list under Settings → Dictionaries.</p></details>
+</section>
+<section id="privacy">
+<h2 data-k="Privacy">Privacy</h2><p data-k="r8">No ads or analytics. This device stores offline games. Apple Game Center handles online turns and records. Tileturn runs no other server.</p>
+<h3>Game Center</h3><p data-k="apple">When signed in, Tileturn uses your Game Center ID to load matches and caches moves on this device to check the history. Apple handles invitations, turns, scores and achievements. Opponents can see your nickname and moves. Leaderboards may show your scores. Manage sharing in iPhone Settings → Game Center.</p>
+<p><a href="https://www.apple.com/legal/privacy/data/en/game-center/">Apple · Game Center <span aria-hidden="true">↗</span></a> &nbsp; <a href="https://privacy.apple.com/">Apple · <span data-k="Privacy">Privacy</span> <span aria-hidden="true">↗</span></a></p>
+<h3 data-k="delete">Deleting your data</h3>
+<p data-k="local">Press and hold a local game, then choose Delete. To remove all local saves, daily scores and settings on this iPhone, delete the app.</p><p data-k="remote">In History, press and hold a finished online game and choose Delete. This removes it from your Game Center list only. Your opponent’s copy and leaderboard scores can remain. Apple manages Game Center data separately.</p>
+</section>
+<section id="contact">
+<h2 data-k="contact">Contact</h2>
+<p data-k="request">For help with Tileturn or questions about your data, email Ted Maertzdorf.</p>
+<a id="mail" href="mailto:support.tedware@gmail.com">support.tedware@gmail.com</a>
+<p data-k="contactnote">For a bug report, include the app version, game language and steps to repeat the issue. Leave out passwords and private account details.</p>
+</section>
+<section id="sources"><h2 data-k="sources">Word lists and credits</h2>
+<ul class="source">
+<li><a href="https://wordlist.aspell.net/scowl_v1-readme/">ENABLE</a> · M. Cooper, Alan Beale <small>English · <span data-k="public">public domain</span></small></li>
+<li><a href="https://github.com/OpenTaal/opentaal-wordlist">Stichting OpenTaal</a> <small>Nederlands · BSD-3-Clause</small></li>
+<li><a href="https://en.wiktionary.org/wiki/Wiktionary:Copyrights">Wiktionary</a> <span data-k="via">via</span> <a href="https://kaikki.org/dictionary/">Kaikki.org</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><small>Deutsch · Français · Español · Italiano · Português · Svenska</small></li>
+</ul>
+<p>Tileturn → <span data-k="Settings">Settings</span> → <span data-k="Licenses">Licenses</span></p>
+</section>
+</main>
+<footer><span>Tileturn · Ted Maertzdorf · 1.0</span><a href="#top"><span data-k="top">Back to top</span> ↑</a></footer>
+<script>
+"use strict";
+const rows = {
+  "Double letter": [
+    "Double letter",
+    "Dubbele letterwaarde",
+    "Doppelter Buchstabenwert",
+    "Lettre double",
+    "Letra doble",
+    "Lettera doppia",
+    "Letra dupla",
+    "Dubbel bokstav"
+  ],
+  "Double word": [
+    "Double word",
+    "Dubbele woordwaarde",
+    "Doppelter Wortwert",
+    "Mot double",
+    "Palabra doble",
+    "Parola doppia",
+    "Palavra dupla",
+    "Dubbelt ord"
+  ],
+  "How to play": [
+    "How to play",
+    "Spelregels",
+    "Spielregeln",
+    "Règles du jeu",
+    "Cómo jugar",
+    "Come si gioca",
+    "Como jogar",
+    "Så spelar du"
+  ],
+  "Licenses": [
+    "Licenses",
+    "Licenties",
+    "Lizenzen",
+    "Licences",
+    "Licencias",
+    "Licenze",
+    "Licenças",
+    "Licenser"
+  ],
+  "Privacy": [
+    "Privacy",
+    "Privacy",
+    "Datenschutz",
+    "Confidentialité",
+    "Privacidad",
+    "Privacy",
+    "Privacidade",
+    "Integritet"
+  ],
+  "Settings": [
+    "Settings",
+    "Instellingen",
+    "Einstellungen",
+    "Réglages",
+    "Ajustes",
+    "Impostazioni",
+    "Ajustes",
+    "Inställningar"
+  ],
+  "Triple letter": [
+    "Triple letter",
+    "Driedubbele letterwaarde",
+    "Dreifacher Buchstabenwert",
+    "Lettre triple",
+    "Letra triple",
+    "Lettera tripla",
+    "Letra tripla",
+    "Tredubbel bokstav"
+  ],
+  "Triple word": [
+    "Triple word",
+    "Driedubbele woordwaarde",
+    "Dreifacher Wortwert",
+    "Mot triple",
+    "Palabra triple",
+    "Parola tripla",
+    "Palavra tripla",
+    "Tredubbelt ord"
+  ],
+  "Turns per player": [
+    "Turns per player",
+    "Beurten per speler",
+    "Züge pro Person",
+    "Tours par joueur",
+    "Turnos por jugador",
+    "Turni per giocatore",
+    "Turnos por jogador",
+    "Drag per spelare"
+  ],
+  "apple": [
+    "When signed in, Tileturn uses your Game Center ID to load matches and caches moves on this device to check the history. Apple handles invitations, turns, scores and achievements. Opponents can see your nickname and moves. Leaderboards may show your scores. Manage sharing in iPhone Settings → Game Center.",
+    "Als je bent ingelogd, gebruikt Tileturn je Game Center-ID om spellen te laden. Een lokale kopie van de zetten helpt om het spelverloop te controleren. Apple verwerkt uitnodigingen, beurten, scores en prestaties. Tegenstanders zien je bijnaam en zetten. Je scores kunnen op ranglijsten staan. Beheer wat je deelt via Instellingen → Game Center op je iPhone.",
+    "Wenn du angemeldet bist, lädt Tileturn Spiele mit deiner Game Center-ID und speichert Züge lokal zwischen, um den Verlauf zu prüfen. Apple verarbeitet Einladungen, Züge, Punkte und Erfolge. Gegner sehen deinen Spitznamen und deine Züge. Punkte können auf Bestenlisten erscheinen. Unter Einstellungen → Game Center auf dem iPhone legst du fest, was du teilst.",
+    "Une fois connecté, Tileturn utilise ton identifiant Game Center pour charger les parties et garde les coups en cache sur l’appareil pour vérifier l’historique. Apple gère les invitations, les tours, les scores et les succès. L’adversaire voit ton pseudo et tes coups. Tes scores peuvent figurer au classement. Gère le partage sur l’iPhone dans Réglages → Game Center.",
+    "Al iniciar sesión, Tileturn usa tu ID de Game Center para cargar partidas y guarda en el dispositivo una copia de las jugadas para comprobar el historial. Apple gestiona invitaciones, turnos, puntos y logros. El rival ve tu alias y tus jugadas. Tus puntos pueden aparecer en las clasificaciones. Elige qué compartir en Ajustes → Game Center en el iPhone.",
+    "Quando accedi, Tileturn usa il tuo ID Game Center per caricare le partite e conserva le mosse sul dispositivo per verificare la cronologia. Apple gestisce inviti, turni, punteggi e obiettivi. Gli avversari vedono il tuo nickname e le tue mosse. I punteggi possono apparire in classifica. Gestisci la condivisione su iPhone in Impostazioni → Game Center.",
+    "Ao iniciar sessão, o Tileturn usa seu ID do Game Center para carregar partidas e salva as jogadas no aparelho para verificar o histórico. A Apple gerencia convites, turnos, pontuações e conquistas. O adversário vê seu apelido e suas jogadas. Seus pontos podem aparecer nas classificações. Gerencie o compartilhamento em Ajustes → Game Center no iPhone.",
+    "När du är inloggad använder Tileturn ditt Game Center-ID för att läsa in spel. Drag sparas tillfälligt på enheten för att kontrollera historiken. Apple hanterar inbjudningar, drag, poäng och prestationer. Motspelare ser ditt smeknamn och dina drag. Dina poäng kan visas på topplistor. Styr vad du delar i Inställningar → Game Center på iPhone."
+  ],
+  "contact": [
+    "Contact",
+    "Contact",
+    "Kontakt",
+    "Contact",
+    "Contacto",
+    "Contatti",
+    "Contato",
+    "Kontakt"
+  ],
+  "contactnote": [
+    "For a bug report, include the app version, game language and steps to repeat the issue. Leave out passwords and private account details.",
+    "Vermeld bij een fout de appversie, speltaal en de stappen waarmee het misgaat. Deel geen wachtwoorden of privégegevens van je account.",
+    "Nenne bei einem Fehler die App-Version, die Spielsprache und die Schritte zum Nachstellen. Sende keine Passwörter oder privaten Kontodaten.",
+    "Pour signaler un problème, indique la version de l’app, la langue du jeu et les étapes pour le reproduire. Ne communique ni mot de passe ni données privées de ton compte.",
+    "Para informar de un error, indica la versión de la app, el idioma y cómo reproducirlo. Omite las contraseñas y los datos privados de tu cuenta.",
+    "Per segnalare un errore, indica la versione dell’app, la lingua del gioco e i passaggi per riprodurlo. Evita password e dati privati dell’account.",
+    "Ao relatar um erro, indique a versão do app, o idioma do jogo e os passos para reproduzi-lo. Omita senhas e dados privados da conta.",
+    "Ange appversion, spelspråk och hur du återskapar ett fel. Utelämna lösenord och privata kontouppgifter."
+  ],
+  "delete": [
+    "Deleting your data",
+    "Je gegevens verwijderen",
+    "Daten löschen",
+    "Supprimer tes données",
+    "Eliminar tus datos",
+    "Eliminare i dati",
+    "Excluir seus dados",
+    "Radera dina uppgifter"
+  ],
+  "example": [
+    "One tile, two words",
+    "Eén letter, twee woorden",
+    "Ein Stein, zwei Wörter",
+    "Une lettre, deux mots",
+    "Una ficha, dos palabras",
+    "Una tessera, due parole",
+    "Uma peça, duas palavras",
+    "En bricka, två ord"
+  ],
+  "first": [
+    "Your first move",
+    "Je eerste zet",
+    "Dein erster Zug",
+    "Ton premier coup",
+    "Tu primera jugada",
+    "La tua prima mossa",
+    "Sua primeira jogada",
+    "Ditt första drag"
+  ],
+  "intro": [
+    "Choose New game, then Bot to practise or Pass & play to share one phone. Pick a dictionary before you start.",
+    "Kies Nieuw spel. Oefen tegen de computer of kies Samen op één iPhone. Kies voor je begint een woordenlijst.",
+    "Wähle Neues Spiel. Übe gegen den Computer oder spielt zu zweit auf einem Gerät. Wähle vorher ein Wörterbuch.",
+    "Choisis Nouvelle partie. Entraîne-toi contre le robot ou joue à deux sur ce téléphone. Choisis un dictionnaire avant de commencer.",
+    "Elige Nueva partida. Practica contra el bot o juega con alguien en un solo móvil. Elige un diccionario antes de empezar.",
+    "Scegli Nuova partita. Allenati contro il bot o gioca in due sullo stesso telefono. Scegli un dizionario prima di iniziare.",
+    "Escolha Nova partida. Treine contra o robô ou jogue a dois no mesmo celular. Selecione um dicionário antes de começar.",
+    "Välj Nytt spel. Öva mot datorn eller spela två på samma telefon. Välj en ordlista innan du börjar."
+  ],
+  "language": [
+    "Language",
+    "Taal",
+    "Sprache",
+    "Langue",
+    "Idioma",
+    "Lingua",
+    "Idioma",
+    "Språk"
+  ],
+  "local": [
+    "Press and hold a local game, then choose Delete. To remove all local saves, daily scores and settings on this iPhone, delete the app.",
+    "Houd een lokaal spel ingedrukt en kies Verwijder. Verwijder de app om alle lokale spellen, dagscores en instellingen op deze iPhone te wissen.",
+    "Halte eine lokale Partie gedrückt und wähle Löschen. Lösche die App, um alle lokalen Spielstände, Tagesergebnisse und Einstellungen von diesem iPhone zu entfernen.",
+    "Maintiens le doigt sur une partie locale et choisis Supprimer. Supprime l’app pour effacer toutes les parties locales, les scores du jour et les réglages de cet iPhone.",
+    "Mantén pulsada una partida local y elige Eliminar. Elimina la app para borrar todas las partidas locales, los resultados diarios y los ajustes de este iPhone.",
+    "Tieni premuta una partita locale e scegli Elimina. Per rimuovere tutti i salvataggi locali, i risultati giornalieri e le impostazioni da questo iPhone, elimina l’app.",
+    "Mantenha uma partida local pressionada e escolha Excluir. Para apagar todas as partidas locais, os resultados diários e os ajustes deste iPhone, apague o app.",
+    "Håll in ett lokalt spel och välj Ta bort. Radera appen för att ta bort alla lokala spel, dagsresultat och inställningar från denna iPhone."
+  ],
+  "points": [
+    "How scoring works",
+    "Zo tel je de punten",
+    "So zählst du Punkte",
+    "Le calcul des points",
+    "Cómo se puntúa",
+    "Come si calcolano i punti",
+    "Como contar os pontos",
+    "Så räknas poängen"
+  ],
+  "public": [
+    "public domain",
+    "publiek domein",
+    "gemeinfrei",
+    "domaine public",
+    "dominio público",
+    "pubblico dominio",
+    "domínio público",
+    "allmän egendom"
+  ],
+  "r0": [
+    "A word starts in the center. You share a rack of seven tiles. Played tiles are replaced after each turn.",
+    "Er ligt al een woord in het midden. Jullie delen één rekje met zeven letters. Na elke beurt wordt het rekje aangevuld.",
+    "In der Mitte liegt ein Startwort. Ihr teilt euch sieben Steine. Nach jedem Zug wird die Ablage aufgefüllt.",
+    "Un mot est déjà posé au centre. Vous partagez sept lettres. Le chevalet se remplit après chaque tour.",
+    "Hay una palabra en el centro. Ambos jugadores comparten siete fichas. El atril se repone después de cada turno.",
+    "Al centro trovi una parola. Condividete sette tessere. Dopo ogni turno le tessere giocate vengono sostituite.",
+    "Já há uma palavra no centro. Os dois jogadores compartilham sete peças. As peças usadas são repostas após cada turno.",
+    "Ett ord ligger redan i mitten. Ni delar på sju brickor. Stället fylls på efter varje drag."
+  ],
+  "r1": [
+    "Tap a tile, then a square, or hold and drag. Connect to the board in one row or column, without gaps. Every word you form must be valid.",
+    "Tik op een letter en dan op een vakje, of houd de letter vast en sleep. Sluit in één rij of kolom zonder gaten aan op het bord. Elk gevormd woord moet geldig zijn.",
+    "Tippe auf einen Stein und dann auf ein Feld oder halte den Stein gedrückt und ziehe ihn. Lege lückenlos in einer Reihe oder Spalte an. Jedes neue Wort muss gültig sein.",
+    "Touche une lettre puis une case, ou maintiens et fais glisser la lettre. Relie tes lettres au jeu sur une ligne ou une colonne, sans espace. Chaque mot formé doit être valide.",
+    "Toca una ficha y luego una casilla, o mantenla pulsada y arrástrala. Conecta con las fichas del tablero en una fila o columna sin huecos. Cada palabra formada debe ser válida.",
+    "Tocca una tessera e poi una casella, oppure tieni premuto e trascina. Collegati alle lettere in gioco su una riga o colonna senza spazi. Ogni parola formata deve essere valida.",
+    "Toque em uma peça e depois em uma casa ou segure e arraste. Conecte as letras às do tabuleiro em uma linha ou coluna sem espaços. Todas as palavras precisam ser válidas.",
+    "Tryck på en bricka och sedan på en ruta, eller håll och dra. Bygg vidare i en rad eller kolumn utan luckor. Alla ord du bildar måste vara giltiga."
+  ],
+  "r2": [
+    "Once per turn, cover a letter with a different one. Stack up to three tiles. Only the top letters spell words.",
+    "Je mag per beurt één letter bedekken met een andere. Stapel tot drie hoog. Alleen de bovenste letters vormen woorden.",
+    "Einmal pro Zug darfst du einen Buchstaben mit einem anderen verdecken. Stapel dürfen drei Steine hoch sein. Nur die obersten Buchstaben bilden Wörter.",
+    "Une fois par tour, tu peux recouvrir une lettre par une autre. Empile jusqu’à trois lettres. Seules celles du dessus forment les mots.",
+    "Una vez por turno puedes tapar una letra con otra distinta. Apila hasta tres fichas. Solo las de arriba forman palabras.",
+    "Una volta per turno puoi coprire una lettera con una diversa. Impila fino a tre tessere. Solo le lettere in cima formano parole.",
+    "Uma vez por turno, você pode cobrir uma letra com outra diferente. Empilhe até três peças. Só as letras do topo formam palavras.",
+    "En gång per drag får du täcka en bokstav med en annan. Stapla högst tre brickor. Bara de översta bokstäverna bildar ord."
+  ],
+  "r3": [
+    "Add the stack heights for each new or changed word. 2L and 3L double or triple a letter, 2W and 3W a word. Each bonus square works once.",
+    "Tel per nieuw of gewijzigd woord de stapelhoogtes op. 2L en 3L verdubbelen of verdrievoudigen een letter, 2W en 3W een woord. Een bonusvak werkt één keer.",
+    "Addiere für jedes neue oder geänderte Wort die Stapelhöhen. 2L und 3L zählen einen Buchstaben doppelt oder dreifach, 2W und 3W das ganze Wort. Jedes Bonusfeld gilt einmal.",
+    "Additionne les hauteurs des piles de chaque mot créé ou modifié. 2L et 3L doublent ou triplent une lettre, 2W et 3W le mot. Chaque case bonus ne sert qu’une fois.",
+    "Suma las alturas de las pilas de cada palabra nueva o modificada. 2L y 3L duplican o triplican una letra, 2W y 3W la palabra. Cada casilla especial se usa una vez.",
+    "Somma le altezze delle pile di ogni parola nuova o modificata. 2L e 3L raddoppiano o triplicano una lettera, 2W e 3W la parola. Ogni casella bonus vale una sola volta.",
+    "Some as alturas das pilhas de cada palavra nova ou alterada. 2L e 3L dobram ou triplicam uma letra, 2W e 3W a palavra. Cada casa bônus vale uma vez.",
+    "Lägg ihop stapelhöjderna för varje nytt eller ändrat ord. 2L och 3L ger dubbla eller tredubbla poäng för en bokstav, 2W och 3W för hela ordet. Varje bonusruta gäller en gång."
+  ],
+  "r4": [
+    "CAT and CAR share a C. Cover it with B to make BAT and BAR. That’s 4 + 4 + 3 = 11 points. Earn 3 for each extra word and 10 for playing all seven tiles.",
+    "KAT en KAM delen de K. Leg er een L op en je maakt LAT en LAM. Dat is 4 + 4 + 3 = 11 punten. Elk extra woord geeft 3 bonuspunten. Alle zeven letters spelen levert 10 extra op.",
+    "HAUS und HAUT teilen sich das H. Mit M darauf entstehen MAUS und MAUT. Das bringt 5 + 5 + 3 = 13 Punkte. Jedes weitere Wort bringt 3 Extrapunkte, alle sieben Steine auf einmal bringen 10.",
+    "CAR et CAS ont un C en commun. Pose un B dessus pour former BAR et BAS. Tu marques 4 + 4 + 3 = 11 points. Gagne 3 points par mot supplémentaire et 10 si tu poses les sept lettres.",
+    "SOL y SAL comparten la S. Cúbrela con una C y formas COL y CAL. Sumas 4 + 4 + 3 = 11 puntos. Ganas 3 por cada palabra adicional y 10 por jugar las siete fichas.",
+    "PANE e PALO hanno la P in comune. Coprila con una C per formare CANE e CALO. Ottieni 5 + 5 + 3 = 13 punti. Guadagni 3 punti per ogni parola in più e 10 se giochi tutte e sette le tessere.",
+    "PATO e PATA têm o P em comum. Cubra o P com um G e forme GATO e GATA. São 5 + 5 + 3 = 13 pontos. Ganhe 3 por palavra adicional e 10 por jogar as sete peças.",
+    "HUS och HÅR delar på H. Lägg ett M ovanpå för att bilda MUS och MÅR. Det ger 4 + 4 + 3 = 11 poäng. Du får 3 extra för varje ytterligare ord och 10 om du lägger alla sju brickorna."
+  ],
+  "r5": [
+    "Each player gets 12 turns in Classic or 6 in Sprint. Swapping tiles uses a turn. Two passes in a row end the game. Highest score wins.",
+    "Iedereen krijgt 12 beurten in Klassiek of 6 in Sprint. Ruilen kost een beurt. Passen jullie allebei na elkaar, dan is het spel afgelopen. De hoogste score wint.",
+    "Ihr habt je 12 Züge in Klassisch oder 6 im Sprint. Tauschen kostet einen Zug. Passt ihr beide nacheinander, endet das Spiel. Die höchste Punktzahl gewinnt.",
+    "Chaque joueur a 12 tours en mode Classique ou 6 en Sprint. Échanger des lettres prend un tour. Deux passes de suite terminent la partie. Le meilleur score gagne.",
+    "Cada jugador tiene 12 turnos en Clásico o 6 en Exprés. Cambiar fichas consume un turno. La partida termina si ambos pasan seguidos. Gana quien tenga más puntos.",
+    "Ognuno ha 12 turni in modalità Classica o 6 in Sprint. Scambiare tessere costa un turno. Se passate entrambi di fila, la partita finisce. Vince chi ha più punti.",
+    "Cada jogador tem 12 turnos no modo Clássico ou 6 no Rápido. Trocar peças custa um turno. Se os dois passarem em sequência, o jogo termina. Vence quem tiver mais pontos.",
+    "Ni har 12 drag var i Klassiskt eller 6 i Sprint. Ett byte kostar ett drag. Om båda passar i följd är spelet slut. Flest poäng vinner."
+  ],
+  "r6": [
+    "Online, you have 72 hours per turn. The daily challenge is one offline move. Make it count!",
+    "Online heb je 72 uur per beurt. In de daguitdaging speel je offline één zet. Haal er zo veel mogelijk punten uit!",
+    "Online hast du 72 Stunden pro Zug. In der Tagesaufgabe hast du offline einen einzigen Zug. Hol das Beste heraus!",
+    "En ligne, tu as 72 heures par tour. Le défi du jour se joue hors ligne en un seul coup. Vise le meilleur score !",
+    "En línea tienes 72 horas por turno. El reto diario consiste en una sola jugada sin conexión. ¡Suma todos los puntos que puedas!",
+    "Online hai 72 ore per turno. Nella sfida del giorno hai una sola mossa offline. Punta al massimo!",
+    "Online, você tem 72 horas por turno. O desafio diário é uma única jogada offline. Tente fazer o máximo de pontos!",
+    "Online har du 72 timmar per drag. I dagens utmaning får du ett enda drag offline. Sikta högt!"
+  ],
+  "r7": [
+    "Words need at least two letters. Skip accents and umlauts, and write ß as SS. Spanish keeps Ñ and Swedish keeps Å, Ä and Ö.",
+    "Een woord heeft minstens twee letters. Laat accenten en umlauten weg en schrijf ß als SS. In het Spaans blijft Ñ staan, in het Zweeds Å, Ä en Ö.",
+    "Wörter brauchen mindestens zwei Buchstaben. Lass Akzente weg und schreibe Ä, Ö, Ü als A, O, U sowie ß als SS. Spanisch behält Ñ, Schwedisch Å, Ä und Ö.",
+    "Un mot compte au moins deux lettres. Enlève les accents et les trémas, et écris SS pour ß. L’espagnol garde le Ñ et le suédois les lettres Å, Ä et Ö.",
+    "Cada palabra necesita al menos dos letras. Omite las tildes y la diéresis y escribe SS en lugar de ß. El español conserva la Ñ y el sueco conserva Å, Ä y Ö.",
+    "Ogni parola deve avere almeno due lettere. Ometti accenti e dieresi e scrivi SS al posto di ß. In spagnolo resta la Ñ, in svedese Å, Ä e Ö.",
+    "Cada palavra precisa de pelo menos duas letras. Ignore acentos e tremas e escreva SS em vez de ß. O espanhol mantém o Ñ e o sueco mantém Å, Ä e Ö.",
+    "Ord måste ha minst två bokstäver. Skriv utan accenter och tyska omljud, och skriv ß som SS. Spanskan behåller Ñ och svenskan Å, Ä och Ö."
+  ],
+  "r8": [
+    "No ads or analytics. This device stores offline games. Apple Game Center handles online turns and records. Tileturn runs no other server.",
+    "Geen advertenties of analyses. Dit apparaat bewaart offline partijen. Apple Game Center verwerkt online beurten en records. Tileturn heeft geen eigen server.",
+    "Keine Werbung oder Nutzungsanalyse. Offlinepartien bleiben auf diesem Gerät. Apple Game Center verwaltet Onlinezüge und Rekorde. Tileturn hat keinen eigenen Server.",
+    "Ni publicité ni analyse d’utilisation. Les parties hors ligne sont enregistrées sur cet appareil. Apple Game Center gère les tours en ligne et les records. Tileturn n’a pas de serveur propre.",
+    "Sin anuncios ni análisis de uso. Las partidas sin conexión se guardan en este dispositivo. Apple Game Center gestiona los turnos en línea y los récords. Tileturn no tiene servidor propio.",
+    "Niente pubblicità o analisi di utilizzo. Le partite offline vengono salvate su questo dispositivo. Apple Game Center gestisce i turni online e i record. Tileturn non ha server propri.",
+    "Sem anúncios ou análise de uso. As partidas offline são salvas neste aparelho. O Game Center da Apple gerencia os turnos online e os recordes. O Tileturn não tem servidor próprio.",
+    "Ingen reklam eller användningsanalys. Offlinespel sparas på den här enheten. Apple Game Center hanterar onlinedrag och rekord. Tileturn har ingen egen server."
+  ],
+  "remote": [
+    "In History, press and hold a finished online game and choose Delete. This removes it from your Game Center list only. Your opponent’s copy and leaderboard scores can remain. Apple manages Game Center data separately.",
+    "Houd in Geschiedenis een afgelopen online spel ingedrukt en kies Verwijder. Het verdwijnt uit jouw Game Center-lijst. Je tegenstander kan het spel houden en scores kunnen op de ranglijst blijven staan. Apple beheert Game Center-gegevens apart.",
+    "Halte im Verlauf eine beendete Onlinepartie gedrückt und wähle Löschen. Sie verschwindet nur aus deiner Game Center-Liste. Die Kopie des Gegners und Einträge in Bestenlisten können erhalten bleiben. Apple verwaltet die Game Center-Daten separat.",
+    "Dans Historique, maintiens le doigt sur une partie en ligne terminée et choisis Supprimer. Elle disparaît de ta liste Game Center. Ton adversaire peut la conserver et les scores peuvent rester au classement. Apple gère les données Game Center séparément.",
+    "En Historial, mantén pulsada una partida en línea finalizada y elige Eliminar. Solo se borra de tu lista de Game Center. Tu rival puede conservar su copia y los puntos pueden seguir en las clasificaciones. Apple gestiona los datos de Game Center por separado.",
+    "In Cronologia, tieni premuta una partita online conclusa e scegli Elimina. Sparisce solo dal tuo elenco di Game Center. La copia dell’avversario e i punteggi in classifica possono restare. Apple gestisce separatamente i dati di Game Center.",
+    "Em Histórico, mantenha uma partida online concluída pressionada e escolha Excluir. Ela sai apenas da sua lista do Game Center. A cópia do adversário e as pontuações nas classificações podem permanecer. A Apple gerencia os dados do Game Center separadamente.",
+    "I Historik håller du in ett avslutat onlinespel och väljer Ta bort. Det försvinner bara från din lista i Game Center. Motspelarens kopia och poäng på topplistorna kan finnas kvar. Apple hanterar data i Game Center separat."
+  ],
+  "request": [
+    "For help with Tileturn or questions about your data, email Ted Maertzdorf.",
+    "Mail Ted Maertzdorf voor hulp met Tileturn of vragen over je gegevens.",
+    "Schreibe Ted Maertzdorf eine E-Mail, wenn du Hilfe mit Tileturn brauchst oder Fragen zu deinen Daten hast.",
+    "Pour toute question sur Tileturn ou tes données, écris à Ted Maertzdorf.",
+    "Si necesitas ayuda con Tileturn o tienes preguntas sobre tus datos, escribe a Ted Maertzdorf.",
+    "Per assistenza su Tileturn o domande sui tuoi dati, scrivi a Ted Maertzdorf.",
+    "Para obter ajuda com o Tileturn ou tirar dúvidas sobre seus dados, envie um e-mail para Ted Maertzdorf.",
+    "Mejla Ted Maertzdorf om du behöver hjälp med Tileturn eller har frågor om dina uppgifter."
+  ],
+  "skip": [
+    "Skip to content",
+    "Naar de inhoud",
+    "Zum Inhalt",
+    "Aller au contenu",
+    "Ir al contenido",
+    "Vai al contenuto",
+    "Ir para o conteúdo",
+    "Till innehållet"
+  ],
+  "sources": [
+    "Word lists and credits",
+    "Woordenlijsten en bronnen",
+    "Wortlisten und Quellen",
+    "Listes de mots et crédits",
+    "Listas de palabras y fuentes",
+    "Liste di parole e fonti",
+    "Listas de palavras e fontes",
+    "Ordlistor och källor"
+  ],
+  "submit": [
+    "Check the points next to Play. Use Undo to take back a tile before you confirm the move.",
+    "Bekijk de punten naast Speel. Tik op Herstel om vóór je zet een letter terug te nemen.",
+    "Prüfe die Punkte neben Spielen. Mit Zurück nimmst du vor dem Bestätigen einen Stein zurück.",
+    "Vérifie les points à côté de Jouer. Touche Annuler pour reprendre une lettre avant de valider.",
+    "Revisa los puntos junto a Jugar. Pulsa Deshacer para retirar una ficha antes de confirmar.",
+    "Controlla i punti accanto a Gioca. Tocca Annulla per riprendere una tessera prima di confermare.",
+    "Confira os pontos ao lado de Jogar. Toque em Desfazer para retirar uma peça antes de confirmar.",
+    "Se poängen bredvid Spela. Tryck på Ångra för att ta tillbaka en bricka innan du bekräftar."
+  ],
+  "tip": [
+    "On iPhone, sign in under Settings → Game Center. Choose New game → Online for matchmaking, or Invite to play a friend. If a move is missing, open the game and tap … → Refresh.",
+    "Log op je iPhone in via Instellingen → Game Center. Via Nieuw spel → Online vind je een tegenstander. Met Nodig uit speel je tegen een vriend. Mis je een zet? Open het spel en tik op … → Vernieuw.",
+    "Melde dich auf dem iPhone unter Einstellungen → Game Center an. Wähle Neues Spiel → Online für die Spielersuche oder Einladen für Freunde. Fehlt ein Zug? Öffne die Partie und tippe auf … → Aktualisieren.",
+    "Sur l’iPhone, connecte-toi dans Réglages → Game Center. Choisis Nouvelle partie → En ligne pour trouver un adversaire ou Inviter pour jouer avec un ami. Si un coup manque, ouvre la partie et touche … → Actualiser.",
+    "En tu iPhone, inicia sesión en Ajustes → Game Center. Elige Nueva partida → En línea para buscar rival o Invitar para jugar con un amigo. Si falta una jugada, abre la partida y toca … → Actualizar.",
+    "Su iPhone, accedi da Impostazioni → Game Center. Scegli Nuova partita → Online per trovare un avversario o Invita per giocare con un amico. Se manca una mossa, apri la partita e tocca … → Aggiorna.",
+    "No iPhone, entre em Ajustes → Game Center. Escolha Nova partida → Online para buscar um adversário ou Convidar para jogar com um amigo. Se faltar uma jogada, abra a partida e toque em … → Atualizar.",
+    "Logga in på iPhone under Inställningar → Game Center. Välj Nytt spel → Online för att hitta en motspelare eller Bjud in för att spela med en vän. Om ett drag saknas, öppna spelet och tryck på … → Uppdatera."
+  ],
+  "tips": [
+    "Playing online",
+    "Online spelen",
+    "Online spielen",
+    "Jouer en ligne",
+    "Jugar en línea",
+    "Giocare online",
+    "Jogar online",
+    "Spela online"
+  ],
+  "title": [
+    "Help & privacy",
+    "Hulp en privacy",
+    "Hilfe und Datenschutz",
+    "Aide et confidentialité",
+    "Ayuda y privacidad",
+    "Aiuto e privacy",
+    "Ajuda e privacidade",
+    "Hjälp och integritet"
+  ],
+  "top": [
+    "Back to top",
+    "Naar boven",
+    "Nach oben",
+    "Haut de page",
+    "Volver arriba",
+    "Torna su",
+    "Voltar ao topo",
+    "Till toppen"
+  ],
+  "via": [
+    "via",
+    "via",
+    "über",
+    "via",
+    "vía",
+    "tramite",
+    "via",
+    "via"
+  ],
+  "words": [
+    "Why was my word rejected?",
+    "Waarom telt mijn woord niet?",
+    "Warum zählt mein Wort nicht?",
+    "Pourquoi mon mot est-il refusé ?",
+    "¿Por qué no se acepta mi palabra?",
+    "Perché la mia parola non vale?",
+    "Por que a palavra foi recusada?",
+    "Varför godkänns inte ordet?"
+  ],
+  "wordtip": [
+    "Check every crossing word. A spelling must be in the game’s offline list. You can export the list under Settings → Dictionaries.",
+    "Controleer ook alle kruiswoorden. De spelling moet in de offline lijst van dit spel staan. Je kunt de lijst delen via Instellingen → Woordenlijsten.",
+    "Prüfe auch alle Querwörter. Die Schreibweise muss im Offline-Wörterbuch der Partie stehen. Du kannst es unter Einstellungen → Wörterbücher exportieren.",
+    "Vérifie aussi les mots croisés. L’orthographe doit figurer dans la liste hors ligne de la partie. Tu peux l’exporter dans Réglages → Dictionnaires.",
+    "Comprueba también los cruces. La palabra debe estar en la lista sin conexión de la partida. Puedes exportarla en Ajustes → Diccionarios.",
+    "Controlla anche gli incroci. La parola deve figurare nella lista offline della partita. Puoi esportarla da Impostazioni → Dizionari.",
+    "Confira também as palavras cruzadas. A grafia deve constar na lista offline da partida. Exporte a lista em Ajustes → Dicionários.",
+    "Kontrollera även korsande ord. Stavningen måste finnas i spelets ordlista. Du kan exportera den via Inställningar → Ordlistor."
+  ]
+};
+const demo = [["BAT","BAR"],["LAT","LAM"],["MAUS","MAUT"],["BAR","BAS"],["COL","CAL"],["CANE","CALO"],["GATO","GATA"],["MUS","MÅR"]];
+const selector = document.querySelector("#lang");
+function show(index) {
+  selector.selectedIndex = index;
+  document.documentElement.lang = selector.value;
+  document.title = "Tileturn · " + rows.title[index];
+  document.querySelectorAll("[data-k]").forEach(node => node.textContent = rows[node.dataset.k][index]);
+  const grid = document.getElementById("grid");
+  grid.replaceChildren();
+  demo[index].forEach((word, column) => [...word].forEach((letter, n) => {
+    if (column && !n) return;
+    const tile = document.createElement("span");
+    tile.className = n ? "tile" : "tile stack";
+    tile.textContent = letter;
+    tile.style.gridArea = column ? (n + 1) + " / 1" : "1 / " + (n + 1);
+    if (!n) tile.appendChild(document.createElement("small")).textContent = "2";
+    grid.appendChild(tile);
+  }));
+}
+const page = new URL(location.href);
+const idx = [...selector.options].findIndex(item => item.value === page.searchParams.get("lang"));
+show(Math.max(0,idx));
+selector.parentElement.hidden = false;
+selector.addEventListener("change", () => {
+  show(selector.selectedIndex);
+  const updated = new URL(location.href);
+  updated.searchParams.set("lang",selector.value);
+  try {history.replaceState(null,"",updated.href)} catch {}
+});
+let collapsed=[];
+window.addEventListener("beforeprint", () => {
+  collapsed = [...document.querySelectorAll("details:not([open])")];
+  collapsed.forEach(d => d.open = true);
+});
+window.addEventListener("afterprint", () => collapsed.forEach(d => d.open = false));
+</script>
+</body>
+</html>
