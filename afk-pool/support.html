@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081412"><meta name="referrer" content="no-referrer">
+<title>AFK Pool · Support</title><meta name="description" content="For a quick game, tap <strong>Play now</strong> to face the computer. Choose <strong>New game</strong> for online matches, house rules or two players sharing one iPhone.">
+<style>
+:root{color-scheme:dark;--base:#081412;--paper:#fff8e4;--muted:#c0d0c8;--gold:#ffcc66;--jade:#88e7bd;--line:#305046;font:100%/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);background:var(--base);overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+body:before{content:"";position:absolute;inset:0 0 auto;height:28rem;z-index:-1;background:radial-gradient(ellipse at 82% 0,#11504066,transparent 71%)}
+a{color:var(--gold);text-decoration-thickness:.07em;text-underline-offset:.2em}
+a:hover,summary:hover{color:white}
+:focus-visible{outline:3px solid var(--jade);outline-offset:4px;border-radius:.2em}
+.wrap{margin:auto;max-width:69rem;padding:0 clamp(1.25rem,5vw,4rem)}
+header,footer,.languages,nav,.logo{display:flex;align-items:center;gap:1.35rem;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{padding:1.25rem 0;border-bottom:1px solid var(--line);gap:.85rem 2rem}
+header a,.languages a{display:inline-flex;align-items:center;min-height:44px;font-size:.98rem;font-weight:600;text-decoration:none}
+.logo{white-space:nowrap;gap:.22em;font:italic 900 1.65rem/1 "Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:-.06em}
+.logo span:first-child{color:var(--gold)}
+nav a{color:var(--muted)}
+nav a[aria-current]{color:var(--paper);box-shadow:inset 0 -2px var(--gold)}
+.languages{gap:.15rem 1.2rem;padding-top:.45rem}
+.languages a{font-size:.875rem;color:var(--muted);font-weight:500}
+.languages a[aria-current],.languages a:hover{color:var(--gold);text-decoration:underline}
+.heading{display:grid;grid-template-columns:1fr clamp(4.5rem,15vw,9.5rem);gap:1.25rem;align-items:center;margin:clamp(1.5rem,5vw,3rem) 0}
+.mark{display:block;width:100%;height:auto;transform:rotate(-18deg);filter:drop-shadow(.3rem .6rem .5rem #0005)}
+small,.tag{font-size:.8rem;color:var(--muted)}
+.tag{color:var(--jade);font-weight:650;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font:italic 900 clamp(2.45rem,6.1vw,4.7rem)/1.01 "Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:-.045em;text-wrap:balance;margin:.6rem 0 1rem}
+h2{font-size:1.3rem;letter-spacing:-.02em;line-height:1.25}
+p{color:var(--muted);max-width:68ch}
+.heading p{font-size:clamp(1rem,1.8vw,1.14rem)}
+strong{color:var(--paper);font-weight:600}
+.content{display:grid;grid-template-columns:minmax(0,1.83fr) minmax(16rem,1fr);align-items:start;gap:clamp(1.5rem,4vw,3rem)}
+.content section,details{border-bottom:1px solid var(--line);padding:1.2rem 0}
+.content section:first-child,details:first-child{border-top:1px solid var(--line)}
+.content p{margin-top:.7rem}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-weight:650;font-size:1.08rem;line-height:1.4;cursor:pointer;list-style:none;padding:.2rem 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;color:var(--gold);font:500 1.5rem/1 system-ui}
+details[open] summary:after{content:"−"}
+details[open] p{padding:0 1rem .25rem 0}
+.source{display:inline-block;margin-top:.85rem;padding:.32rem 0;font-weight:550}
+aside{padding:1.4rem;background:#112a23;border-radius:1rem;border:1px solid var(--line)}
+aside h2{color:var(--gold)}
+aside p{font-size:.98rem}
+.email{display:block;width:100%;padding:.88rem .6rem;background:var(--gold);color:var(--base);font-size:.956rem;font-weight:680;line-height:1.35;text-align:center;border-radius:.66rem;text-decoration:none;margin-top:1.2rem}
+.email:hover{background:#ffdf97;color:var(--base)}
+footer{margin-top:3rem;padding:1.55rem 0 2.4rem;border-top:1px solid var(--line);gap:1rem}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+.page{display:none}
+.page:target,.page[data-active]{display:block}
+body:not(:has(.page:target)) .page:first-of-type:not([data-off]){display:block}
+@media(max-width:46rem){
+ .content{display:flex;flex-direction:column;gap:2rem}.content>*{width:100%}
+ .heading{gap:.75rem;align-items:start;grid-template-columns:minmax(0,1fr) clamp(3.2rem,14vw,5.5rem)}
+ .heading .tag,.heading h1{grid-column:1}
+ .heading p{grid-column:1/-1}
+ .heading .mark{grid-row:1/3;grid-column:2;align-self:center}
+ h1{margin:.1rem 0 .4rem}
+ .tag{font-size:.7rem;letter-spacing:.08em}
+ .languages{gap:0 1rem}.languages a{font-size:.82rem}
+ header{gap:.3rem 1rem}nav{gap:1rem}.logo{font-size:1.45rem}
+ header a{font-size:.94rem}footer{margin-top:1.8rem}.content section,details{padding:.96rem 0}
+}
+@media(min-width:46.001rem){
+ .heading .mark{grid-column:2;grid-row:1/4}.heading{row-gap:0}
+}
+@media(max-width:23rem){.heading .mark{display:none}.heading{grid-template-columns:1fr}}
+@media print{body{background:white;color:black}.wrap{max-width:100%}.language,nav,.languages,.mark,footer{display:none}
+ aside,aside h2,p,strong,h1,h2,a,.tag,.email{color:black;background:transparent}.content{display:block}aside{margin-top:1.5rem}}
+</style></head><body><main>
+<article class="page" id="en" lang="en" data-title="AFK Pool · Support"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=en#en" aria-current="page">Support</a><a href="privacy.html?lang=en#en">Privacy</a></nav></header>
+<nav class="languages" aria-label="Language">
+<a lang="en" hreflang="en" href="support.html?lang=en#en" aria-current="page">English</a>
+<a lang="nl" hreflang="nl" href="support.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="support.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="support.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="support.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Version 1.0</span><h1>How can we help?</h1><p>For a quick game, tap <strong>Play now</strong> to face the computer. Choose <strong>New game</strong> for online matches, house rules or two players sharing one iPhone.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-en" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-en" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-en)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-en)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<details open><summary>How do I invite a friend?</summary>
+<p>If you see <strong>Invite a friend</strong> on the home screen, tap it to open Quick Play directly in Game Center.</p>
+<p>Sign in to Game Center on both iPhones. Open <strong>Friends</strong> to manage your Game Center friends. Choose <strong>New game</strong> → <strong>Online</strong>, select the rules and tap <strong>Find opponent</strong>. If prompted, tap <strong>Connect to Game Center</strong>. Choose your friend in the Game Center window and finish your first turn.</p>
+</details>
+<details><summary>Where do I accept an invitation?</summary>
+<p>Open AFK Pool and pull down on the home screen to refresh. Tap the match marked <strong>Accept invitation</strong>. To decline, tap <strong>…</strong> beside the match and choose <strong>Decline invitation</strong>.</p>
+</details>
+<details><summary>Do we have to play at the same time?</summary>
+<p>You can play hours apart. Finish your turn, including any extra shots. Your opponent can watch the replay when they return. To send a reminder, open <strong>…</strong> beside a waiting match and tap <strong>Send reminder</strong>. Check Game Center notification settings on your iPhone if alerts are missing.</p>
+</details>
+<details><summary>A shot didn’t send. What should I do?</summary>
+<p>Keep the app installed. Reconnect to the internet, check that you’re using the same Game Center account, then reopen the match. Tap <strong>Retry sending</strong> if it appears. Deleting the app can erase a pending shot.</p>
+</details>
+<details><summary>How do I aim and add spin?</summary>
+<p>Tap a ball to aim or drag on the cloth. Use the arrows to make small adjustments. Tap the white ball below the table and move the red dot above center for follow or below for draw. Adjust the power slider, then tap <strong>Shoot</strong>.</p>
+</details>
+<details><summary>When can I shoot the eight?</summary>
+<p>Clear your group first. In <strong>Classic</strong>, tap a pocket before shooting the eight. Sinking it in the wrong pocket, too early or on a foul loses the game. Open <strong>…</strong> above the table and select <strong>Rules</strong> to see which rules apply.</p>
+</details>
+<details><summary>How do I score in carom?</summary>
+<p>In <strong>Carom</strong>, the white ball must touch both other balls in a single shot. Each success earns a point and another shot. First to five wins.</p>
+</details>
+<details><summary>Where are the settings?</summary>
+<p>Tap the sliders on the home screen to adjust sound, haptics, cloth color, aim guides or automatic replays. <strong>Language</strong> opens the app’s settings on your iPhone.</p>
+</details>
+</div><aside><h2>Contact support</h2><p>Include your iPhone model, iOS version, game mode and the steps that led to the problem. Leave out passwords, account details and other players’ names.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20support">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="privacy.html?lang=en#en">Privacy</a></footer></div></article>
+<article class="page" id="nl" lang="nl" data-title="AFK Pool · Hulp"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=nl#nl" aria-current="page">Hulp</a><a href="privacy.html?lang=nl#nl">Privacy</a></nav></header>
+<nav class="languages" aria-label="Taal">
+<a lang="en" hreflang="en" href="support.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="support.html?lang=nl#nl" aria-current="page">Nederlands</a>
+<a lang="de" hreflang="de" href="support.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="support.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="support.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Versie 1.0</span><h1>Waarmee kunnen we je helpen?</h1><p>Tik op <strong>Nu spelen</strong> voor een potje tegen de computer. Kies <strong>Nieuwe partij</strong> om online, met eigen regels of met twee spelers op één iPhone te spelen.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-nl" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-nl" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-nl)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-nl)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<details open><summary>Hoe nodig ik een vriend uit?</summary>
+<p>Zie je <strong>Vriend uitnodigen</strong> op het startscherm? Tik erop om direct een snel spel via Game Center te starten.</p>
+<p>Log op beide iPhones in bij Game Center. Open <strong>Vrienden</strong> om je Game Center-vrienden te beheren. Kies <strong>Nieuwe partij</strong> → <strong>Online</strong>, kies de regels en tik op <strong>Tegenstander zoeken</strong>. Tik waar nodig op <strong>Verbind met Game Center</strong>. Kies je vriend in Game Center en maak je eerste beurt af.</p>
+</details>
+<details><summary>Waar accepteer ik een uitnodiging?</summary>
+<p>Open AFK Pool en trek het beginscherm omlaag om de lijst te vernieuwen. Tik op de partij met <strong>Uitnodiging accepteren</strong>. Wil je niet meedoen? Tik naast de partij op <strong>…</strong> en kies <strong>Uitnodiging afwijzen</strong>.</p>
+</details>
+<details><summary>Moeten we tegelijk spelen?</summary>
+<p>Er mag gerust een paar uur tussen jullie beurten zitten. Maak je beurt af, inclusief eventuele extra stoten. De ander kan je beurt terugkijken. Tik naast een partij waarin je wacht op <strong>…</strong> en kies <strong>Herinnering sturen</strong>. Krijg je geen meldingen? Controleer de meldingsinstellingen van Game Center op je iPhone.</p>
+</details>
+<details><summary>Mijn stoot is niet verstuurd. Wat nu?</summary>
+<p>Laat de app geïnstalleerd. Herstel je internetverbinding, controleer of je hetzelfde Game Center-account gebruikt en open de partij opnieuw. Tik op <strong>Opnieuw versturen</strong> als die optie verschijnt. Als je de app verwijdert, kun je een onverstuurde stoot kwijtraken.</p>
+</details>
+<details><summary>Hoe richt ik en geef ik effect?</summary>
+<p>Tik op een bal om te richten of sleep over het laken. Met de pijltjes stel je de hoek nauwkeurig af. Tik op de witte bal onder de tafel en zet de rode stip boven het midden voor een doorschietstoot of eronder voor een trekstoot. Stel de kracht in met de schuifregelaar en tik op <strong>Stoten</strong>.</p>
+</details>
+<details><summary>Wanneer mag ik op de zwarte 8 spelen?</summary>
+<p>Pot eerst alle ballen van je groep. Bij <strong>Klassiek</strong> tik je vóór de stoot op de gekozen pocket. Je verliest als je de 8 te vroeg, in de verkeerde pocket of bij een fout pot. Bekijk de <strong>Spelregels</strong> via <strong>…</strong> boven de tafel.</p>
+</details>
+<details><summary>Hoe scoor ik bij carambole?</summary>
+<p>Raak bij <strong>Carambole</strong> met de witte bal de twee andere ballen in één stoot. Je krijgt dan een punt en mag nog eens stoten. Wie het eerst vijf punten heeft, wint.</p>
+</details>
+<details><summary>Waar staan de instellingen?</summary>
+<p>Tik op de schuifjes op het beginscherm om geluid, trillingen, de kleur van het laken, richtlijnen en herhalingen aan te passen. Met <strong>Taal</strong> open je de appinstellingen op je iPhone.</p>
+</details>
+</div><aside><h2>Neem contact op</h2><p>Vermeld je iPhone-model, iOS-versie, spelmodus en wat je deed voordat het misging. Laat wachtwoorden, accountgegevens en namen van andere spelers weg.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20support">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="privacy.html?lang=nl#nl">Privacy</a></footer></div></article>
+<article class="page" id="de" lang="de" data-title="AFK Pool · Hilfe"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=de#de" aria-current="page">Hilfe</a><a href="privacy.html?lang=de#de">Datenschutz</a></nav></header>
+<nav class="languages" aria-label="Sprache">
+<a lang="en" hreflang="en" href="support.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="support.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="support.html?lang=de#de" aria-current="page">Deutsch</a>
+<a lang="fr" hreflang="fr" href="support.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="support.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Version 1.0</span><h1>Wie können wir helfen?</h1><p>Für eine schnelle Partie gegen den Computer tippst du auf <strong>Jetzt spielen</strong>. Unter <strong>Neue Partie</strong> kannst du online spielen, eigene Regeln festlegen oder dir ein iPhone mit einer zweiten Person teilen.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-de" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-de" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-de)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-de)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<details open><summary>Wie lade ich jemanden ein?</summary>
+<p>Siehst du <strong>Freund einladen</strong> auf dem Startbildschirm? Tippe darauf, um direkt ein Schnellspiel über Game Center zu starten.</p>
+<p>Meldet euch auf beiden iPhones beim Game Center an. Unter <strong>Freunde</strong> verwaltest du deine Game Center-Freundschaften. Wähle <strong>Neue Partie</strong> → <strong>Online</strong>, lege die Regeln fest und tippe auf <strong>Gegner suchen</strong>. Tippe bei Bedarf auf <strong>Mit Game Center verbinden</strong>. Wähle die Person im Game Center aus und beende deinen ersten Zug.</p>
+</details>
+<details><summary>Wo nehme ich eine Einladung an?</summary>
+<p>Öffne AFK Pool und ziehe die Startseite nach unten, um die Liste zu aktualisieren. Tippe auf die Partie mit <strong>Einladung annehmen</strong>. Zum Ablehnen wählst du neben der Partie <strong>…</strong> und dann <strong>Einladung ablehnen</strong>.</p>
+</details>
+<details><summary>Müssen wir gleichzeitig spielen?</summary>
+<p>Zwischen euren Zügen können Stunden liegen. Beende deinen Zug mit allen zusätzlichen Stößen. Dein Gegenüber kann ihn später ansehen. Tippe neben einer wartenden Partie auf <strong>…</strong> und dann auf <strong>Erinnerung senden</strong>. Prüfe bei fehlenden Hinweisen die Game Center-Mitteilungen auf deinem iPhone.</p>
+</details>
+<details><summary>Mein Stoß wurde nicht gesendet. Was nun?</summary>
+<p>Lass die App installiert. Stelle die Internetverbindung wieder her und prüfe, ob du dasselbe Game Center-Konto verwendest. Öffne die Partie erneut und tippe auf <strong>Erneut senden</strong>, falls angezeigt. Beim Löschen der App können ausstehende Stöße verloren gehen.</p>
+</details>
+<details><summary>Wie ziele ich und spiele mit Effet?</summary>
+<p>Tippe zum Zielen auf eine Kugel oder ziehe über das Tuch. Mit den Pfeilen justierst du den Winkel. Tippe auf die Weiße unter dem Tisch. Ziehe den roten Punkt für einen Nachläufer über die Mitte oder für einen Rückläufer darunter. Stelle die Stärke am Regler ein und tippe auf <strong>Stoßen</strong>.</p>
+</details>
+<details><summary>Wann darf ich die Acht spielen?</summary>
+<p>Versenke zuerst alle Kugeln deiner Gruppe. Im Modus <strong>Klassisch</strong> tippst du vor dem Stoß auf die gewünschte Tasche. Fällt die Acht zu früh, in die falsche Tasche oder bei einem Foul, verlierst du. Die <strong>Regeln</strong> findest du unter <strong>…</strong> über dem Tisch.</p>
+</details>
+<details><summary>Wie punkte ich bei der Karambolage?</summary>
+<p>Triff bei <strong>Karambolage</strong> mit der Weißen beide anderen Kugeln in einem Stoß. Du bekommst einen Punkt und darfst erneut stoßen. Wer zuerst fünf Punkte hat, gewinnt.</p>
+</details>
+<details><summary>Wo finde ich die Einstellungen?</summary>
+<p>Tippe auf die Regler auf der Startseite. Dort änderst du Ton, Haptik, Tuchfarbe, Zielhilfen und automatische Wiederholungen. <strong>Sprache</strong> öffnet die App-Einstellungen auf deinem iPhone.</p>
+</details>
+</div><aside><h2>Support kontaktieren</h2><p>Nenne dein iPhone-Modell, die iOS-Version, den Spielmodus und die Schritte vor dem Problem. Lass Passwörter, Kontodaten und Namen anderer Spieler weg.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20support">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="privacy.html?lang=de#de">Datenschutz</a></footer></div></article>
+<article class="page" id="fr" lang="fr" data-title="AFK Pool · Assistance"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=fr#fr" aria-current="page">Assistance</a><a href="privacy.html?lang=fr#fr">Confidentialité</a></nav></header>
+<nav class="languages" aria-label="Langue">
+<a lang="en" hreflang="en" href="support.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="support.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="support.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="support.html?lang=fr#fr" aria-current="page">Français</a>
+<a lang="es" hreflang="es" href="support.html?lang=es#es">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Version 1.0</span><h1>Besoin d’aide ?</h1><p>Touchez <strong>Jouer</strong> pour affronter l’ordinateur. Choisissez <strong>Nouvelle partie</strong> pour jouer en ligne, définir vos règles ou jouer à deux sur le même iPhone.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-fr" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-fr" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-fr)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-fr)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<details open><summary>Comment inviter un ami ?</summary>
+<p>Si le bouton <strong>Inviter un ami</strong> apparaît sur l’écran d’accueil, touchez-le pour ouvrir une partie rapide dans Game Center.</p>
+<p>Connectez-vous à Game Center sur les deux iPhone. Ouvrez <strong>Amis</strong> pour gérer vos amis Game Center. Choisissez <strong>Nouvelle partie</strong> → <strong>En ligne</strong>, sélectionnez les règles et touchez <strong>Trouver un adversaire</strong>. Au besoin, touchez <strong>Se connecter à Game Center</strong>. Choisissez votre ami dans Game Center et terminez votre premier tour.</p>
+</details>
+<details><summary>Où accepter une invitation ?</summary>
+<p>Ouvrez AFK Pool et tirez l’écran d’accueil vers le bas pour actualiser la liste. Touchez la partie portant la mention <strong>Accepter l’invitation</strong>. Pour la refuser, touchez <strong>…</strong> à côté de la partie, puis <strong>Refuser l’invitation</strong>.</p>
+</details>
+<details><summary>Faut-il jouer en même temps ?</summary>
+<p>Plusieurs heures peuvent séparer vos tours. Terminez votre tour, y compris les coups supplémentaires. Votre adversaire pourra le revoir à son retour. Touchez <strong>…</strong> à côté d’une partie en attente, puis <strong>Envoyer un rappel</strong>. En l’absence d’alertes, vérifiez les notifications de Game Center sur votre iPhone.</p>
+</details>
+<details><summary>Mon coup n’a pas été envoyé. Que faire ?</summary>
+<p>Gardez l’app installée. Rétablissez la connexion internet, vérifiez que vous utilisez le même compte Game Center, puis rouvrez la partie. Touchez <strong>Réessayer l’envoi</strong> si cette option apparaît. Supprimer l’app peut effacer un coup en attente.</p>
+</details>
+<details><summary>Comment viser et donner de l’effet ?</summary>
+<p>Touchez une bille ou faites glisser le doigt sur le tapis. Affinez la visée avec les flèches. Touchez la blanche sous la table et déplacez le point rouge au-dessus du centre pour un coulé ou en dessous pour un rétro. Réglez la puissance, puis touchez <strong>Jouer</strong>.</p>
+</details>
+<details><summary>Quand puis-je jouer la 8 ?</summary>
+<p>Empochez d’abord toutes les billes de votre groupe. En mode <strong>Classique</strong>, touchez la poche visée avant de jouer la 8. Vous perdez si vous l’empochez trop tôt, dans la mauvaise poche ou en commettant une faute. Consultez les <strong>Règles</strong> via <strong>…</strong> au-dessus de la table.</p>
+</details>
+<details><summary>Comment marquer au billard carambole ?</summary>
+<p>En mode <strong>Carambole</strong>, touchez les deux autres billes avec la blanche en un seul coup. Vous gagnez un point et rejouez. La première personne à cinq points remporte la partie.</p>
+</details>
+<details><summary>Où se trouvent les réglages ?</summary>
+<p>Touchez les curseurs sur l’écran d’accueil pour régler le son, les vibrations, la couleur du tapis, les guides de visée et les rediffusions automatiques. <strong>Langue</strong> ouvre les réglages de l’app sur votre iPhone.</p>
+</details>
+</div><aside><h2>Contacter l’assistance</h2><p>Précisez le modèle de votre iPhone, la version d’iOS, le mode de jeu et les étapes qui ont précédé le problème. Évitez les mots de passe, les données de compte et les noms des autres joueurs.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20support">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="privacy.html?lang=fr#fr">Confidentialité</a></footer></div></article>
+<article class="page" id="es" lang="es" data-title="AFK Pool · Ayuda"><div class="wrap">
+<header><div class="logo"><span>AFK</span><span>POOL</span></div><nav><a href="support.html?lang=es#es" aria-current="page">Ayuda</a><a href="privacy.html?lang=es#es">Privacidad</a></nav></header>
+<nav class="languages" aria-label="Idioma">
+<a lang="en" hreflang="en" href="support.html?lang=en#en">English</a>
+<a lang="nl" hreflang="nl" href="support.html?lang=nl#nl">Nederlands</a>
+<a lang="de" hreflang="de" href="support.html?lang=de#de">Deutsch</a>
+<a lang="fr" hreflang="fr" href="support.html?lang=fr#fr">Français</a>
+<a lang="es" hreflang="es" href="support.html?lang=es#es" aria-current="page">Español</a>
+</nav>
+<div class="heading"><span class="tag">iPhone · Versión 1.0</span><h1>¿En qué podemos ayudarte?</h1><p>Toca <strong>Jugar ahora</strong> para enfrentarte al ordenador. Elige <strong>Nueva partida</strong> para jugar en línea, personalizar las reglas o compartir un iPhone entre dos personas.</p><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+ <defs>
+ <radialGradient id="ball-es" cx=".34" cy=".2" r=".82">
+ <stop stop-color="#59716c"/><stop offset=".37" stop-color="#1b2725"/><stop offset=".88" stop-color="#030606"/><stop offset="1" stop-color="#12322d"/>
+ </radialGradient>
+ <radialGradient id="label-es" cx=".24" cy=".32" r=".82">
+ <stop stop-color="#fffcef"/><stop offset=".8" stop-color="#f8eaca"/><stop offset="1" stop-color="#d5b875"/>
+ </radialGradient></defs>
+ <circle cx="80" cy="80" r="77" fill="url(#ball-es)" stroke="#71998c" stroke-width=".7"/>
+ <path d="M24 49Q57 -3 115 24Q88 18 58 31Q43 30 24 49" fill="#fdedbf" opacity=".58"/>
+ <circle cx="81" cy="77" r="38" fill="url(#label-es)"/>
+ <g fill="none" stroke="#091411" stroke-width="8"><ellipse cx="81" cy="66" rx="10" ry="9"/><ellipse cx="81" cy="86" rx="12" ry="11"/></g>
+ </svg></div>
+<div class="content"><div class="sections">
+<details open><summary>¿Cómo invito a un amigo?</summary>
+<p>Si ves <strong>Invitar a un amigo</strong> en la pantalla de inicio, tócalo para abrir una partida rápida en Game Center.</p>
+<p>Iniciad sesión en Game Center en ambos iPhone. Abre <strong>Amigos</strong> para gestionar tus amistades en Game Center. Elige <strong>Nueva partida</strong> → <strong>En línea</strong>, selecciona las reglas y toca <strong>Buscar rival</strong>. Si se te pide, toca <strong>Conectar a Game Center</strong>. Elige a tu amigo en Game Center y termina tu primer turno.</p>
+</details>
+<details><summary>¿Dónde acepto una invitación?</summary>
+<p>Abre AFK Pool y desliza la pantalla de inicio hacia abajo para actualizar la lista. Toca la partida que indica <strong>Aceptar invitación</strong>. Para rechazarla, toca <strong>…</strong> junto a la partida y elige <strong>Rechazar invitación</strong>.</p>
+</details>
+<details><summary>¿Tenemos que jugar a la vez?</summary>
+<p>Pueden pasar horas entre un turno y otro. Termina tu turno con todos los tiros adicionales. Tu rival podrá ver la repetición al volver. Toca <strong>…</strong> junto a una partida en espera y elige <strong>Enviar recordatorio</strong>. Si no recibes avisos, revisa las notificaciones de Game Center en el iPhone.</p>
+</details>
+<details><summary>No se ha enviado mi tiro. ¿Qué hago?</summary>
+<p>Mantén la app instalada. Recupera la conexión a internet, comprueba que usas la misma cuenta de Game Center y vuelve a abrir la partida. Toca <strong>Reintentar envío</strong> si aparece. Si eliminas la app, puedes perder un tiro pendiente.</p>
+</details>
+<details><summary>¿Cómo apunto y doy efecto?</summary>
+<p>Toca una bola para apuntar o arrastra el dedo por el paño. Ajusta la dirección con las flechas. Toca la blanca bajo la mesa y mueve el punto rojo por encima del centro para que la bola avance o por debajo para que retroceda. Ajusta la potencia y toca <strong>Tirar</strong>.</p>
+</details>
+<details><summary>¿Cuándo puedo tirar a la ocho?</summary>
+<p>Mete primero todas las bolas de tu grupo. En el modo <strong>Clásico</strong>, toca la tronera elegida antes de tirar a la ocho. Pierdes si la metes antes de tiempo, en otra tronera o al cometer una falta. Consulta las <strong>Reglas</strong> en <strong>…</strong> encima de la mesa.</p>
+</details>
+<details><summary>¿Cómo puntúo en carambola?</summary>
+<p>En <strong>Carambola</strong>, toca las dos bolas restantes con la blanca en un solo tiro. Ganas un punto y vuelves a tirar. Gana quien llegue antes a cinco.</p>
+</details>
+<details><summary>¿Dónde están los ajustes?</summary>
+<p>Toca los controles de la pantalla de inicio para configurar el sonido, la vibración, el color del paño, las guías de puntería y las repeticiones automáticas. <strong>Idioma</strong> abre los ajustes de la app en el iPhone.</p>
+</details>
+</div><aside><h2>Contacta con el equipo</h2><p>Indica el modelo de tu iPhone, la versión de iOS, el modo de juego y los pasos previos al problema. Omite las contraseñas, los datos de tu cuenta y los nombres de otros jugadores.</p><a class="email" href="mailto:support.tedware@gmail.com?subject=AFK%20Pool%20support">support.tedware@gmail.com</a></aside></div>
+<footer><small>AFK Pool · Ted Maertzdorf</small><a href="privacy.html?lang=es#es">Privacidad</a></footer></div></article>
+</main><script>
+function displayLocale(){
+ const locale = location.hash.slice(1) || new URLSearchParams(location.search).get("lang") || "en";
+ const chosen = Array.from(document.querySelectorAll(".page")).find(e => e.id===locale) || document.querySelector(".page");
+ for(const el of document.querySelectorAll(".page")){
+   el.toggleAttribute("data-active", el===chosen);
+   el.toggleAttribute("data-off", el!==chosen);
+ }
+ document.documentElement.lang=chosen.lang;
+ document.title=chosen.dataset.title;
+}
+displayLocale();
+window.addEventListener("hashchange",displayLocale);
+</script></body></html>
